@@ -12,6 +12,7 @@ Key features include:
 - Support for various compression algorithms (LZFSE by default)
 
 This framework is built on top of AppleArchive framework, which is available in macOS 10.14 / iOS 14.0 / iPadOS 14.0 and later. Please see [the official documentation](https://developer.apple.com/documentation/applearchive) for more information on the underlying APIs.
+  - This framework targets: iOS 15, macOS 10.14 (Sonoma), and visionOS 2.0
 
 ## Topics
 

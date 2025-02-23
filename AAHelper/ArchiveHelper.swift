@@ -2,7 +2,7 @@
 //  AAHelper.swift
 //  AAHelper
 //
-//  Created by 高橋亨平 on 2025/02/23.
+//  Created by TAKAHASHI, Kyohei (kcrt) on 2025/02/23.
 //
 
 import Foundation
